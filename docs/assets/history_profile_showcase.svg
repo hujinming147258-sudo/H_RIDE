@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+  
+  <defs>
+    <linearGradient id="hrhp_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F8FC"/>
+      <stop offset="50%" stop-color="#EEF2F8"/>
+      <stop offset="100%" stop-color="#E6ECF5"/>
+    </linearGradient>
+    <radialGradient id="hrhp_caustic1" cx="20%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#DCE6F3" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#DCE6F3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hrhp_caustic2" cx="84%" cy="84%" r="54%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#D6E1F0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#D6E1F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hrhp_glass" x1="0" y1="0" x2="0.12" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="hrhp_subglass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F7FB" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.74"/>
+    </linearGradient>
+    <linearGradient id="hrhp_rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="hrhp_sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hrhp_lens" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.97"/>
+      <stop offset="55%" stop-color="#F7FAFE" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.93"/>
+    </linearGradient>
+    <linearGradient id="hrhp_accent_glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="1.0"/>
+    </linearGradient>
+    <linearGradient id="hrhp_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="hrhp_shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="hrhp_pill_shadow" x="-12%" y="-18%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  
+  <rect width="960" height="360" rx="28" fill="url(#hrhp_bg)"/>
+  <ellipse cx="192" cy="65" rx="422" ry="238" fill="url(#hrhp_caustic1)"/>
+  <ellipse cx="787" cy="302" rx="422" ry="223" fill="url(#hrhp_caustic2)"/>
+  <path d="M -20 266 Q 307 166 614 245 T 980 158" fill="none" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="26"/>
+  <path d="M -20 101 Q 432 36 980 122" fill="none" stroke="#FFFFFF" stroke-opacity="0.50" stroke-width="18"/>
+  <rect x="0.75" y="0.75" width="958.5" height="358.5" rx="27.25" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <text x="32" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#14181F" letter-spacing="0.4">HISTORY &amp; RIDER PROFILE · 骑行记录管理与个人遥测中心</text>
+  <g filter="url(#hrhp_pill_shadow)">
+    <rect x="794" y="18" width="138" height="28" rx="14" fill="url(#hrhp_lens)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="863" y="36" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#0A84FF">本地 JSON 持久化</text>
+  </g>
+
+  <!-- LEFT PANEL (x=28, w=442, h=282): Real HistoryScreen -->
+  
+  <g filter="url(#hrhp_shadow)">
+    <rect x="28" y="56" width="442" height="282" rx="24" fill="url(#hrhp_glass)" stroke="url(#hrhp_rim)" stroke-width="1.2"/>
+    <path d="M 52 57.2 L 446 57.2 A 24 24 0 0 1 468.8 80 L 468.8 104.0 Q 249.0 82.0 29.2 104.0 L 29.2 80 A 24 24 0 0 1 52 57.2 Z" fill="url(#hrhp_sheen)"/>
+    <line x1="52" y1="336.8" x2="446" y2="336.8" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="1"/>
+  </g>
+  <text x="52" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#14181F">骑行数据管理 · HistoryScreen</text>
+  <!-- Search Pill -->
+  <rect x="52" y="98" width="394" height="32" rx="16" fill="#F4F7FB" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="70" cy="114" r="5" fill="none" stroke="#64748B" stroke-width="1.6"/>
+  <line x1="74" y1="118" x2="78" y2="122" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="88" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" fill="#64748B">搜索骑行记录...</text>
+
+  <!-- 4 Equal Summary Stats (4x92 + 3x8.67 -> 92x4 + 26 = 394) -->
+  
+    <rect x="52" y="142" width="92" height="54" rx="12" fill="url(#hrhp_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="64" y1="143" x2="132" y2="143" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="98"  y="161" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">总记录</text>
+  <text x="98"  y="183" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13.5" font-weight="700" fill="#14181F">24 次</text>
+
+  
+    <rect x="153" y="142" width="92" height="54" rx="12" fill="url(#hrhp_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="165" y1="143" x2="233" y2="143" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="199" y="161" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">累计距离</text>
+  <text x="199" y="183" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13.5" font-weight="700" fill="#0A84FF">682 km</text>
+
+  
+    <rect x="253" y="142" width="92" height="54" rx="12" fill="url(#hrhp_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="265" y1="143" x2="333" y2="143" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="299" y="161" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">极速</text>
+  <text x="299" y="183" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13.5" font-weight="700" fill="#14181F">46.2</text>
+
+  
+    <rect x="354" y="142" width="92" height="54" rx="12" fill="url(#hrhp_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="366" y1="143" x2="434" y2="143" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="400" y="161" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">最大 G</text>
+  <text x="400" y="183" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13.5" font-weight="700" fill="#14181F">2.18 G</text>
+
+  <!-- Real RideRecordCard -->
+  
+    <rect x="52" y="208" width="394" height="110" rx="16" fill="url(#hrhp_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="68" y1="209" x2="430" y2="209" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="68"  y="232" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="700" fill="#14181F">骑行记录 · 36.45 km</text>
+  <text x="430" y="232" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11" fill="#64748B">12月18日 07:30 · 01:18:42</text>
+  <line x1="68" y1="244" x2="430" y2="244" stroke="#E2E8F0" stroke-width="1"/>
+  <!-- 4 Equal MetricItems inside RideRecordCard -->
+  <text x="108" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">距离</text>
+  <text x="108" y="284" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#0A84FF">36.45 km</text>
+
+  <text x="202" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">均速</text>
+  <text x="202" y="284" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#14181F">27.8 km/h</text>
+
+  <text x="296" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">爬升</text>
+  <text x="296" y="284" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#14181F">+642 m</text>
+
+  <text x="390" y="264" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">最大 G</text>
+  <text x="390" y="284" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#14181F">2.18 G</text>
+
+  <text x="68"  y="306" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">支持轨迹回放、重命名记录与安全删除确认</text>
+
+  <!-- RIGHT PANEL (x=490, w=442, h=282): Real ProfileScreen -->
+  
+  <g filter="url(#hrhp_shadow)">
+    <rect x="490" y="56" width="442" height="282" rx="24" fill="url(#hrhp_glass)" stroke="url(#hrhp_rim)" stroke-width="1.2"/>
+    <path d="M 514 57.2 L 908 57.2 A 24 24 0 0 1 930.8 80 L 930.8 104.0 Q 711.0 82.0 491.2 104.0 L 491.2 80 A 24 24 0 0 1 514 57.2 Z" fill="url(#hrhp_sheen)"/>
+    <line x1="514" y1="336.8" x2="908" y2="336.8" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="1"/>
+  </g>
+  <text x="514" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#14181F">个人中心 · ProfileScreen</text>
+  <rect x="850" y="66" width="58" height="24" rx="12" fill="#EEF2F7"/>
+  <text x="879" y="82" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#14181F">设置</text>
+
+  <!-- Rider Header Card -->
+  
+    <rect x="514" y="98" width="394" height="72" rx="16" fill="url(#hrhp_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="530" y1="99" x2="892" y2="99" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <circle cx="548" cy="134" r="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 538 140 L 545 130 L 549 135 L 554 126 L 560 140" fill="none" stroke="#14181F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="580" y="128" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#14181F">骑手 · LiquidVelo</text>
+  <text x="580" y="148" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" fill="#64748B">热爱破风与林道探索 · 保持专注</text>
+  <rect x="822" y="120" width="72" height="26" rx="13" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="858" y="137" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#0A84FF">名片背景</text>
+
+  <!-- InteractiveSplineCanvas Telemetry Module -->
+  
+    <rect x="514" y="182" width="394" height="88" rx="16" fill="url(#hrhp_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="530" y1="183" x2="892" y2="183" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="530" y="203" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#14181F">交互式遥测趋势 · InteractiveSplineCanvas</text>
+  <text x="892" y="203" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#0A84FF">里程 / 速度 / G值</text>
+  <path d="M 530 256 C 578 248, 616 226, 666 232 C 718 238, 764 214, 822 220 C 858 224, 876 216, 892 212 L 892 260 L 530 260 Z" fill="url(#hrhp_area)"/>
+  <path d="M 530 256 C 578 248, 616 226, 666 232 C 718 238, 764 214, 822 220 C 858 224, 876 216, 892 212" fill="none" stroke="#0A84FF" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="776" cy="218" r="4" fill="#FFFFFF" stroke="#0A84FF" stroke-width="2.2"/>
+
+  <!-- Background Lock Permission Row -->
+  
+    <rect x="514" y="282" width="394" height="36" rx="12" fill="url(#hrhp_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="526" y1="283" x2="896" y2="283" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="530" y="304" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#14181F">后台高耗电与锁屏常驻权限</text>
+  <text x="892" y="304" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#0A84FF">已授权 · 常驻保护</text>
+</svg>

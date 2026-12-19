@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340">
+  
+  <defs>
+    <linearGradient id="hra_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F8FC"/>
+      <stop offset="50%" stop-color="#EEF2F8"/>
+      <stop offset="100%" stop-color="#E6ECF5"/>
+    </linearGradient>
+    <radialGradient id="hra_caustic1" cx="20%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#DCE6F3" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#DCE6F3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hra_caustic2" cx="84%" cy="84%" r="54%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#D6E1F0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#D6E1F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hra_glass" x1="0" y1="0" x2="0.12" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="hra_subglass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F7FB" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.74"/>
+    </linearGradient>
+    <linearGradient id="hra_rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="hra_sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hra_lens" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.97"/>
+      <stop offset="55%" stop-color="#F7FAFE" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.93"/>
+    </linearGradient>
+    <linearGradient id="hra_accent_glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="1.0"/>
+    </linearGradient>
+    <linearGradient id="hra_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="hra_shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="hra_pill_shadow" x="-12%" y="-18%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  
+  <rect width="960" height="340" rx="28" fill="url(#hra_bg)"/>
+  <ellipse cx="192" cy="61" rx="422" ry="224" fill="url(#hra_caustic1)"/>
+  <ellipse cx="787" cy="286" rx="422" ry="211" fill="url(#hra_caustic2)"/>
+  <path d="M -20 252 Q 307 156 614 231 T 980 150" fill="none" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="26"/>
+  <path d="M -20 95 Q 432 34 980 116" fill="none" stroke="#FFFFFF" stroke-opacity="0.50" stroke-width="18"/>
+  <rect x="0.75" y="0.75" width="958.5" height="338.5" rx="27.25" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <text x="32" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#14181F" letter-spacing="0.4">SAFETY CONTROLS &amp; ARCHITECTURE · 骑行控制中心与系统架构</text>
+  <g filter="url(#hra_pill_shadow)">
+    <rect x="786" y="18" width="146" height="28" rx="14" fill="url(#hra_lens)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="859" y="36" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#64748B">Foreground Service</text>
+  </g>
+
+  <!-- LEFT PANEL (x=28, w=442, h=262): Real CountdownOverlay + ExitSafetyDialog -->
+  
+  <g filter="url(#hra_shadow)">
+    <rect x="28" y="56" width="442" height="262" rx="24" fill="url(#hra_glass)" stroke="url(#hra_rim)" stroke-width="1.2"/>
+    <path d="M 52 57.2 L 446 57.2 A 24 24 0 0 1 468.8 80 L 468.8 104.0 Q 249.0 82.0 29.2 104.0 L 29.2 80 A 24 24 0 0 1 52 57.2 Z" fill="url(#hra_sheen)"/>
+    <line x1="52" y1="316.8" x2="446" y2="316.8" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="1"/>
+  </g>
+  <text x="52" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#14181F">启程倒计时与防误触控制中心</text>
+  <text x="52" y="103" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" fill="#64748B">CountdownOverlay · ExitSafetyDialog 长按 3 秒安全锁</text>
+
+  <!-- Left Sub-card: 3-2-1 Countdown Ring (w=148) -->
+  
+    <rect x="52" y="120" width="148" height="176" rx="18" fill="url(#hra_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="70" y1="121" x2="182" y2="121" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="126" y="144" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#64748B">3-2-1 启程倒计时</text>
+  <g transform="translate(126, 206)">
+    <circle r="38" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="5"/>
+    <circle r="38" fill="none" stroke="#0A84FF" stroke-width="5" stroke-dasharray="165 80" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="11" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="30" font-weight="700" fill="#14181F">3</text>
+  </g>
+  <text x="126" y="276" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">触感波形 · 可跳过</text>
+
+  <!-- Right Sub-card: ExitSafetyDialog (w=232, x=214..446) -->
+  
+    <rect x="214" y="120" width="232" height="176" rx="18" fill="url(#hra_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="232" y1="121" x2="428" y2="121" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="330" y="144" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="12" font-weight="700" fill="#14181F">骑行控制中心</text>
+  <!-- Long-press 3s save button -->
+  <rect x="234" y="158" width="192" height="44" rx="22" fill="url(#hra_accent_glass)"/>
+  <line x1="252" y1="159.2" x2="408" y2="159.2" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="330" y="177" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">长按 3 秒 · 完成并保存</text>
+  <text x="330" y="193" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10" fill="#FFFFFF" fill-opacity="0.86">防误触环形进度确认</text>
+  <!-- 2x2 symmetric control buttons -->
+  <rect x="234" y="212" width="91" height="32" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="279.5" y="232" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#14181F">暂停记录</text>
+  <rect x="335" y="212" width="91" height="32" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="380.5" y="232" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#14181F">返回码表</text>
+
+  <rect x="234" y="252" width="91" height="32" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="279.5" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#0A84FF">继续记录</text>
+  <rect x="335" y="252" width="91" height="32" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="380.5" y="272" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#64748B">放弃记录</text>
+
+  <!-- RIGHT PANEL (x=490, w=442, h=262): Clean Layered Architecture -->
+  
+  <g filter="url(#hra_shadow)">
+    <rect x="490" y="56" width="442" height="262" rx="24" fill="url(#hra_glass)" stroke="url(#hra_rim)" stroke-width="1.2"/>
+    <path d="M 514 57.2 L 908 57.2 A 24 24 0 0 1 930.8 80 L 930.8 104.0 Q 711.0 82.0 491.2 104.0 L 491.2 80 A 24 24 0 0 1 514 57.2 Z" fill="url(#hra_sheen)"/>
+    <line x1="514" y1="316.8" x2="908" y2="316.8" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="1"/>
+  </g>
+  <text x="514" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#14181F">分层数据流架构 · Architecture</text>
+  <text x="514" y="103" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" fill="#64748B">传感器采集 → 状态汇聚 → 本地归档 → 液态玻璃渲染</text>
+
+  <!-- Layer 1: Sensors & Service (2 symmetric cards) -->
+  
+    <rect x="514" y="120" width="190" height="48" rx="12" fill="url(#hra_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="526" y1="121" x2="692" y2="121" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="609" y="140" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#0A84FF">LocationTrackingHelper</text>
+  <text x="609" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">GPS 轨迹 · 海拔 · 前台保活</text>
+
+  
+    <rect x="718" y="120" width="190" height="48" rx="12" fill="url(#hra_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="730" y1="121" x2="896" y2="121" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="813" y="140" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#0A84FF">SensorManagerHelper</text>
+  <text x="813" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">三轴加速度 · 倾角 · 气压计</text>
+
+  <line x1="609" y1="168" x2="609" y2="184" stroke="#CBD5E1" stroke-width="1.8"/>
+  <line x1="813" y1="168" x2="813" y2="184" stroke="#CBD5E1" stroke-width="1.8"/>
+
+  <!-- Layer 2: Foreground Service & State -->
+  
+    <rect x="514" y="184" width="394" height="48" rx="12" fill="url(#hra_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="526" y1="185" x2="896" y2="185" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="711" y="204" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#14181F">CyclingTrackingService · RideRepository</text>
+  <text x="711" y="220" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">实时遥测 StateFlow · 锁屏持续记录 · Gson 本地记录库</text>
+
+  <line x1="711" y1="232" x2="711" y2="248" stroke="#CBD5E1" stroke-width="1.8"/>
+
+  <!-- Layer 3: Compose Liquid Glass UI -->
+  
+    <rect x="514" y="248" width="394" height="48" rx="12" fill="url(#hra_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="526" y1="249" x2="896" y2="249" stroke="#FFFFFF" stroke-opacity="0.94" stroke-width="1"/>
+  <text x="711" y="268" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#0A84FF">Jetpack Compose · GlassCore Optical Backdrop</text>
+  <text x="711" y="284" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" fill="#64748B">MapScreen · RideActive · History · Tools · Profile</text>
+</svg>
