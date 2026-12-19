@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330">
+  <defs>
+    <linearGradient id="tpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF4FB"/>
+    </linearGradient>
+    <linearGradient id="curveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#28C2B0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#28C2B0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="330" rx="22" fill="url(#tpBg)"/>
+
+  <text x="28" y="34" fill="#12161F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">DUAL-DISCIPLINE TIRE PRESSURE LAB · 山地 / 公路胎压物理测算</text>
+  <rect x="744" y="16" width="188" height="24" rx="12" fill="#0A84FF" fill-opacity="0.12"/>
+  <text x="838" y="32" text-anchor="middle" fill="#0A84FF" font-family="ui-monospace, monospace" font-size="11" font-weight="600">PSI ↔ BAR Real-Time</text>
+
+  <!-- Left: Interactive Calculator Panel -->
+  <g transform="translate(28, 52)" filter="url(#sh)">
+    <rect width="388" height="252" rx="22" fill="#FFFFFF" stroke="#E2E8F0"/>
+
+    <!-- Segmented Switch -->
+    <rect x="18" y="16" width="352" height="36" rx="18" fill="#E3EBF6"/>
+    <rect x="22" y="20" width="172" height="28" rx="14" fill="#0A84FF"/>
+    <text x="108" y="39" text-anchor="middle" fill="#FFFFFF" font-family="'PingFang SC', sans-serif" font-size="12.5" font-weight="700">山地车 MTB</text>
+    <text x="280" y="39" text-anchor="middle" fill="#5D687A" font-family="'PingFang SC', sans-serif" font-size="12.5" font-weight="600">公路车 Road</text>
+
+    <!-- Front & Rear PSI Cards -->
+    <rect x="18" y="66" width="170" height="84" rx="16" fill="#F6F8FC" stroke="#E2E8F0"/>
+    <text x="32" y="88" fill="#5D687A" font-family="'PingFang SC', sans-serif" font-size="11">前轮推荐气压</text>
+    <text x="32" y="122" fill="#0A84FF" font-family="ui-monospace, monospace" font-size="28" font-weight="800">20.4</text>
+    <text x="108" y="122" fill="#64748B" font-family="ui-monospace, monospace" font-size="12" font-weight="700">psi</text>
+    <text x="32" y="140" fill="#334155" font-family="ui-monospace, monospace" font-size="11.5">1.41 bar</text>
+
+    <rect x="200" y="66" width="170" height="84" rx="16" fill="#F6F8FC" stroke="#E2E8F0"/>
+    <text x="214" y="88" fill="#5D687A" font-family="'PingFang SC', sans-serif" font-size="11">后轮推荐气压</text>
+    <text x="214" y="122" fill="#0A84FF" font-family="ui-monospace, monospace" font-size="28" font-weight="800">23.0</text>
+    <text x="290" y="122" fill="#64748B" font-family="ui-monospace, monospace" font-size="12" font-weight="700">psi</text>
+    <text x="214" y="140" fill="#334155" font-family="ui-monospace, monospace" font-size="11.5">1.59 bar</text>
+
+    <!-- Sliders -->
+    <text x="20" y="174" fill="#12161F" font-family="'PingFang SC', sans-serif" font-size="12" font-weight="600">骑手体重 + 整车重量</text>
+    <text x="368" y="174" text-anchor="end" fill="#0A84FF" font-family="ui-monospace, monospace" font-size="12" font-weight="700">70.0 kg + 14.0 kg</text>
+    <rect x="20" y="184" width="348" height="8" rx="4" fill="#D6E0EE"/>
+    <rect x="20" y="184" width="165" height="8" rx="4" fill="#0A84FF"/>
+    <rect x="169" y="177" width="32" height="22" rx="11" fill="#FFFFFF" stroke="#0A84FF" stroke-width="1.5"/>
+
+    <!-- Tire Width Pills -->
+    <g transform="translate(20, 212)" font-family="ui-monospace, monospace" font-size="11" font-weight="600">
+      <rect x="0" y="0" width="62" height="26" rx="13" fill="#EEF3FA"/>
+      <text x="31" y="17" text-anchor="middle" fill="#5D687A">2.1"</text>
+      <rect x="70" y="0" width="66" height="26" rx="13" fill="#EEF3FA"/>
+      <text x="103" y="17" text-anchor="middle" fill="#5D687A">2.25"</text>
+      <rect x="144" y="0" width="66" height="26" rx="13" fill="#0A84FF"/>
+      <text x="177" y="17" text-anchor="middle" fill="#FFFFFF">2.35"</text>
+      <rect x="218" y="0" width="62" height="26" rx="13" fill="#EEF3FA"/>
+      <text x="249" y="17" text-anchor="middle" fill="#5D687A">2.4"</text>
+      <rect x="288" y="0" width="60" height="26" rx="13" fill="#EEF3FA"/>
+      <text x="318" y="17" text-anchor="middle" fill="#5D687A">2.6"</text>
+    </g>
+  </g>
+
+  <!-- Right: Physics Model Curve & Modifier Matrix -->
+  <g transform="translate(436, 52)" filter="url(#sh)">
+    <rect width="496" height="252" rx="22" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="22" y="30" fill="#12161F" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700">Non-Linear Tire Volume &amp; Load Scaling Curve</text>
+    <text x="22" y="48" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">P_road ∝ (W/78)^0.88 × (28/w)^1.5  ·  P_mtb ∝ (W/85)^0.85 × (2.35/w)^1.2</text>
+
+    <!-- Chart Frame -->
+    <g transform="translate(30, 64)">
+      <line x1="0" y1="0" x2="436" y2="0" stroke="#E2E8F0"/>
+      <line x1="0" y1="36" x2="436" y2="36" stroke="#E2E8F0" stroke-dasharray="3 3"/>
+      <line x1="0" y1="72" x2="436" y2="72" stroke="#E2E8F0" stroke-dasharray="3 3"/>
+      <line x1="0" y1="108" x2="436" y2="108" stroke="#CBD5E1"/>
+
+      <!-- Road curve (blue) -->
+      <path d="M 10,16 C 110,36 240,56 424,72" fill="none" stroke="#0A84FF" stroke-width="2.8" stroke-linecap="round"/>
+      <circle cx="145" cy="40" r="5" fill="#0A84FF"/>
+      <text x="155" y="36" fill="#0A84FF" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">28c Road · 68.5 psi</text>
+
+      <!-- MTB curve (teal) -->
+      <path d="M 10,70 C 125,82 260,92 424,100 L 424,108 L 10,108 Z" fill="url(#curveFill)"/>
+      <path d="M 10,70 C 125,82 260,92 424,100" fill="none" stroke="#28C2B0" stroke-width="2.8" stroke-linecap="round"/>
+      <circle cx="218" cy="88" r="5" fill="#28C2B0"/>
+      <text x="228" y="84" fill="#0F766E" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">2.35" MTB · 22.0 psi</text>
+    </g>
+
+    <!-- Modifier Chips -->
+    <g transform="translate(22, 194)" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11">
+      <rect x="0" y="0" width="144" height="40" rx="12" fill="#F6F8FC" stroke="#E2E8F0"/>
+      <text x="12" y="17" fill="#5D687A" font-size="10">MTB 胎体系数</text>
+      <text x="12" y="33" fill="#12161F" font-family="ui-monospace, monospace" font-weight="700">0.92× ~ 1.10×</text>
+
+      <rect x="154" y="0" width="144" height="40" rx="12" fill="#F6F8FC" stroke="#E2E8F0"/>
+      <text x="166" y="17" fill="#5D687A" font-size="10">Road 胎体系数</text>
+      <text x="166" y="33" fill="#12161F" font-family="ui-monospace, monospace" font-weight="700">1.00× ~ 1.09×</text>
+
+      <rect x="308" y="0" width="144" height="40" rx="12" fill="#F6F8FC" stroke="#E2E8F0"/>
+      <text x="320" y="17" fill="#5D687A" font-size="10">林道 / 铺装路况</text>
+      <text x="320" y="33" fill="#0A84FF" font-family="ui-monospace, monospace" font-weight="700">0.88× ~ 1.06×</text>
+    </g>
+  </g>
+</svg>

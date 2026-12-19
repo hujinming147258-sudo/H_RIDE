@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F8FC"/>
+      <stop offset="100%" stop-color="#EBF2FA"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#28C2B0"/>
+    </linearGradient>
+    <linearGradient id="elevFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="mapBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142338"/>
+      <stop offset="100%" stop-color="#1D3350"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="380" rx="22" fill="url(#bg)"/>
+
+  <!-- Section Header -->
+  <text x="28" y="34" fill="#12161F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">REAL-TIME CYCLING COCKPIT · 实时骑行遥测驾驶舱</text>
+  <rect x="814" y="16" width="118" height="24" rx="12" fill="#28B44D" fill-opacity="0.14"/>
+  <circle cx="828" cy="28" r="4" fill="#28B44D"/>
+  <text x="838" y="32" fill="#15803D" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11" font-weight="600">GPS ±3m · 实时</text>
+
+  <!-- LEFT COLUMN: Speedometer Dial + Glance Cards -->
+  <g transform="translate(28, 52)" filter="url(#cardShadow)">
+    <rect width="310" height="236" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- 270 deg Speedometer Arc -->
+    <g transform="translate(155, 118)">
+      <path d="M -64,64 A 90,90 0 1,1 64,64" fill="none" stroke="#12161F" stroke-opacity="0.09" stroke-width="13" stroke-linecap="round"/>
+      <path d="M -64,64 A 90,90 0 1,1 74,-52" fill="none" stroke="url(#arcGrad)" stroke-width="13" stroke-linecap="round"/>
+      <text x="-12" y="10" text-anchor="middle" fill="#12161F" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="52" font-weight="800">34</text>
+      <text x="44" y="10" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="30" font-weight="700">.8</text>
+      <text x="0" y="34" text-anchor="middle" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">km/h</text>
+      <text x="0" y="76" text-anchor="middle" fill="#5D687A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">最大速度 46.2 km/h</text>
+    </g>
+  </g>
+
+  <!-- 3 Glance Cards under Speedometer -->
+  <g transform="translate(28, 300)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="98" height="60" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="49" y="23" text-anchor="middle" fill="#64748B" font-family="'PingFang SC', sans-serif" font-size="10.5">骑行耗时</text>
+    <text x="49" y="45" text-anchor="middle" fill="#12161F" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">01:18:42</text>
+
+    <rect x="106" y="0" width="98" height="60" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="155" y="23" text-anchor="middle" fill="#64748B" font-family="'PingFang SC', sans-serif" font-size="10.5">累计里程</text>
+    <text x="155" y="45" text-anchor="middle" fill="#0A84FF" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">36.45 km</text>
+
+    <rect x="212" y="0" width="98" height="60" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="261" y="23" text-anchor="middle" fill="#64748B" font-family="'PingFang SC', sans-serif" font-size="10.5">当前海拔</text>
+    <text x="261" y="45" text-anchor="middle" fill="#12161F" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">418 m</text>
+  </g>
+
+  <!-- RIGHT TOP: G-Force Card + Elevation Spline -->
+  <g transform="translate(356, 52)" filter="url(#cardShadow)">
+    <!-- G-Force Telemetry Card -->
+    <rect x="0" y="0" width="276" height="148" rx="20" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="18" y="30" fill="#12161F" font-family="'PingFang SC', sans-serif" font-size="14" font-weight="700">实时加速度 · 3-Axis IMU</text>
+    <text x="18" y="48" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">EMA Filter (α = 0.85↑ / 0.32↓)</text>
+    <text x="18" y="98" fill="#12161F" font-family="ui-monospace, monospace" font-size="36" font-weight="800">1.42</text>
+    <text x="108" y="98" fill="#0A84FF" font-family="ui-monospace, monospace" font-size="18" font-weight="700">G</text>
+    <text x="18" y="126" fill="#5D687A" font-family="ui-monospace, monospace" font-size="12">最高峰值: 2.18 G</text>
+    <!-- Mini G-force target reticle -->
+    <g transform="translate(216, 86)">
+      <circle cx="0" cy="0" r="36" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <circle cx="0" cy="0" r="22" fill="none" stroke="#CBD5E1" stroke-dasharray="3 3" stroke-width="1"/>
+      <line x1="-36" y1="0" x2="36" y2="0" stroke="#CBD5E1" stroke-width="1"/>
+      <line x1="0" y1="-36" x2="0" y2="36" stroke="#CBD5E1" stroke-width="1"/>
+      <circle cx="13" cy="-10" r="11" fill="#0A84FF" fill-opacity="0.22"/>
+      <circle cx="13" cy="-10" r="5" fill="#0A84FF"/>
+    </g>
+
+    <!-- Elevation Spline Card -->
+    <rect x="292" y="0" width="284" height="148" rx="20" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="310" y="30" fill="#12161F" font-family="'PingFang SC', sans-serif" font-size="14" font-weight="700">海拔轮廓分析</text>
+    <text x="558" y="30" text-anchor="end" fill="#0A84FF" font-family="ui-monospace, monospace" font-size="12" font-weight="700">累计爬升 +642.5 m</text>
+    <rect x="310" y="42" width="248" height="24" rx="10" fill="#EEF3FA"/>
+    <text x="320" y="58" fill="#12161F" font-family="ui-monospace, monospace" font-size="12" font-weight="700">418.4 m</text>
+    <text x="548" y="58" text-anchor="end" fill="#5D687A" font-family="ui-monospace, monospace" font-size="10.5">最高 512m · 最低 42m</text>
+    <g transform="translate(310, 74)">
+      <path d="M0,56 C28,50 48,38 78,42 C108,46 128,18 164,14 C194,11 216,28 248,22 L248,62 L0,62 Z" fill="url(#elevFill)"/>
+      <path d="M0,56 C28,50 48,38 78,42 C108,46 128,18 164,14 C194,11 216,28 248,22" fill="none" stroke="#0A84FF" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="164" y1="0" x2="164" y2="62" stroke="#12161F" stroke-opacity="0.28" stroke-width="1.2"/>
+      <circle cx="164" cy="14" r="8" fill="#0A84FF" fill-opacity="0.28"/>
+      <circle cx="164" cy="14" r="4.5" fill="#0A84FF"/>
+      <circle cx="164" cy="14" r="2" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <!-- RIGHT BOTTOM: Live Trajectory Minimap + 3s Hold-to-Save Safety Ring -->
+  <g transform="translate(356, 214)" filter="url(#cardShadow)">
+    <!-- Trajectory Minimap -->
+    <rect x="0" y="0" width="386" height="146" rx="20" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="18" y="28" fill="#12161F" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="700">实时轨迹记录 · OSMDroid / ArcGIS</text>
+    <rect x="292" y="12" width="76" height="22" rx="11" fill="#EEF3FA"/>
+    <text x="330" y="27" text-anchor="middle" fill="#334155" font-family="'PingFang SC', sans-serif" font-size="10.5" font-weight="600">道路 / 卫星</text>
+
+    <rect x="16" y="40" width="354" height="90" rx="14" fill="url(#mapBg)"/>
+    <!-- Grid lines inside minimap -->
+    <path d="M16,70 L370,70 M16,100 L370,100 M104,40 L104,130 M193,40 L193,130 M282,40 L282,130" stroke="#94A3B8" stroke-opacity="0.12" stroke-width="1"/>
+    <!-- Cycling polyline -->
+    <path d="M48,112 C86,108 112,68 158,76 C202,84 226,56 276,66 C306,72 322,86 340,64" fill="none" stroke="#0A84FF" stroke-width="4" stroke-linecap="round"/>
+    <!-- Start dot -->
+    <circle cx="48" cy="112" r="7" fill="#FFFFFF"/>
+    <circle cx="48" cy="112" r="4.5" fill="#28B44D"/>
+    <!-- Live rider dot -->
+    <circle cx="340" cy="64" r="12" fill="#0A84FF" fill-opacity="0.28"/>
+    <circle cx="340" cy="64" r="7" fill="#FFFFFF"/>
+    <circle cx="340" cy="64" r="4.5" fill="#0A84FF"/>
+
+    <!-- Exit Safety 3s Hold Card -->
+    <rect x="402" y="0" width="174" height="146" rx="20" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="489" y="26" text-anchor="middle" fill="#12161F" font-family="'PingFang SC', sans-serif" font-size="12.5" font-weight="700">骑行安全锁</text>
+    <g transform="translate(489, 84)">
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#E2E8F0" stroke-width="6"/>
+      <path d="M 0,-42 A 42,42 0 1,1 -38,18" fill="none" stroke="#0A84FF" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="32" fill="#0A84FF"/>
+      <text x="0" y="-2" text-anchor="middle" fill="#FFFFFF" font-family="'PingFang SC', sans-serif" font-size="12" font-weight="700">长按 3 秒</text>
+      <text x="0" y="14" text-anchor="middle" fill="#DBEAFE" font-family="'PingFang SC', sans-serif" font-size="9.5">完成并保存</text>
+    </g>
+  </g>
+</svg>

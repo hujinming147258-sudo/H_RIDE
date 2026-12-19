@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_bg_white">#FFFFFF</color>
+    <color name="velo_accent">#0A84FF</color>
+    <color name="velo_bg">#F6F8FC</color>
+    <color name="velo_muted">#64748B</color>
+    <color name="velo_surface">#FFFFFF</color>
+    <color name="velo_white">#111827</color>
+</resources>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350">
+  <defs>
+    <linearGradient id="uiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1524"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <linearGradient id="glassSurface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="dockBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="350" rx="22" fill="url(#uiBg)"/>
+
+  <text x="28" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">LIQUID GLASS INTERACTIONS · 光学玻璃交互与多维主题工作室</text>
+
+  <!-- TOP LEFT: Slide-to-Start & 3-2-1 Countdown -->
+  <g transform="translate(28, 52)">
+    <rect width="438" height="176" rx="20" fill="url(#glassSurface)" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="22" y="30" fill="#E2E8F0" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="700">右滑启程 &amp; 3-2-1 触感倒计时</text>
+    <text x="22" y="48" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">CountdownOverlay · Spring Physics + Haptic Waveforms</text>
+
+    <!-- Slide Track -->
+    <rect x="22" y="72" width="262" height="54" rx="27" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle cx="49" cy="99" r="22" fill="#0A84FF"/>
+    <path d="M43,99 L55,99 M50,94 L55,99 L50,104" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="168" y="104" text-anchor="middle" fill="#CBD5E1" font-family="'PingFang SC', sans-serif" font-size="13" font-weight="500">右滑开始骑行  &gt;&gt;&gt;</text>
+
+    <!-- 3-2-1 Countdown Ring -->
+    <g transform="translate(362, 102)">
+      <circle cx="0" cy="0" r="46" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <path d="M 0,-38 A 38,38 0 1,1 -33,19" fill="none" stroke="#28C2B0" stroke-width="5.5" stroke-linecap="round"/>
+      <text x="0" y="12" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="34" font-weight="800">3</text>
+    </g>
+
+    <text x="22" y="154" fill="#94A3B8" font-family="'PingFang SC', sans-serif" font-size="11">支持跳过倒计时 · 取消返回 · 独立触感反馈</text>
+  </g>
+
+  <!-- TOP RIGHT: Theme Studio & 7-Day / Z1-Z5 Analytics -->
+  <g transform="translate(486, 52)">
+    <rect width="446" height="176" rx="20" fill="url(#glassSurface)" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="22" y="30" fill="#E2E8F0" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="700">主题预设 · 6 组自定义重点色 · 光学折射强度</text>
+
+    <!-- Two Theme Cards -->
+    <rect x="22" y="44" width="194" height="58" rx="14" fill="#F6F8FC"/>
+    <circle cx="44" cy="73" r="12" fill="#0A84FF"/>
+    <text x="64" y="69" fill="#12161F" font-family="'PingFang SC', sans-serif" font-size="12" font-weight="700">晴空冰川白</text>
+    <text x="64" y="86" fill="#5D687A" font-family="ui-monospace, monospace" font-size="10">#0A84FF · #28C2B0</text>
+
+    <rect x="230" y="44" width="194" height="58" rx="14" fill="#FAF6F0"/>
+    <circle cx="252" cy="73" r="12" fill="#D96B43"/>
+    <text x="272" y="69" fill="#1E1915" font-family="'PingFang SC', sans-serif" font-size="12" font-weight="700">暖绒茶白丝绸</text>
+    <text x="272" y="86" fill="#73685D" font-family="ui-monospace, monospace" font-size="10">#D96B43 · #CF9054</text>
+
+    <!-- 6 Quick Accent Orbs -->
+    <g transform="translate(22, 122)">
+      <circle cx="14" cy="14" r="13" fill="#0A84FF" stroke="#FFFFFF" stroke-width="2"/>
+      <circle cx="50" cy="14" r="13" fill="#D96B43" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="86" cy="14" r="13" fill="#16A34A" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="122" cy="14" r="13" fill="#D97706" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="158" cy="14" r="13" fill="#6D5BD0" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="194" cy="14" r="13" fill="#181C24" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+
+      <!-- Glass Strength Indicator -->
+      <text x="234" y="10" fill="#CBD5E1" font-family="'PingFang SC', sans-serif" font-size="10.5">光学玻璃折射强度</text>
+      <text x="402" y="10" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">85%</text>
+      <rect x="234" y="18" width="168" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.16"/>
+      <rect x="234" y="18" width="96" height="7" rx="3.5" fill="#38BDF8"/>
+    </g>
+
+    <text x="22" y="164" fill="#94A3B8" font-family="'PingFang SC', sans-serif" font-size="11">支持自定义三色 HEX、16:9 名片与码表图片/视频背景、Z1–Z5 遥测分析</text>
+  </g>
+
+  <!-- BOTTOM: Floating Apple-Style Liquid Glass Dock Bar -->
+  <g transform="translate(28, 246)">
+    <!-- Location Orb -->
+    <circle cx="32" cy="40" r="28" fill="url(#dockBg)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2"/>
+    <circle cx="32" cy="40" r="9" fill="none" stroke="#F8FAFC" stroke-width="2"/>
+    <circle cx="32" cy="40" r="3" fill="#38BDF8"/>
+
+    <!-- Center 4-Tab Dock -->
+    <rect x="82" y="6" width="668" height="68" rx="34" fill="url(#dockBg)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2"/>
+    <!-- Refracted Active Pill -->
+    <rect x="90" y="13" width="160" height="54" rx="27" fill="#0A84FF" fill-opacity="0.34" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="170" y="45" text-anchor="middle" fill="#FFFFFF" font-family="'PingFang SC', sans-serif" font-size="14" font-weight="700">骑行 · Ride</text>
+    <text x="334" y="45" text-anchor="middle" fill="#CBD5E1" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="500">记录 · History</text>
+    <text x="498" y="45" text-anchor="middle" fill="#CBD5E1" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="500">工具 · Tools</text>
+    <text x="662" y="45" text-anchor="middle" fill="#CBD5E1" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="500">我的 · Profile</text>
+
+    <!-- Start Ride Pill -->
+    <rect x="772" y="12" width="132" height="56" rx="28" fill="#0A84FF" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
+    <polygon points="802,32 802,48 815,40" fill="#FFFFFF"/>
+    <text x="854" y="45" text-anchor="middle" fill="#FFFFFF" font-family="'PingFang SC', sans-serif" font-size="14" font-weight="700">开始骑行</text>
+  </g>
+</svg>

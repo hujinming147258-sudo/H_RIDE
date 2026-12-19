@@ -1,0 +1,3 @@
+-keep class com.liquidvelo.app.model.** { *; }
+-keepclassmembers class com.liquidvelo.app.model.** { *; }
+-dontwarn org.osmdroid.**

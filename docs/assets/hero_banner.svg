@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09111E"/>
+      <stop offset="52%" stop-color="#0F1C32"/>
+      <stop offset="100%" stop-color="#0B192B"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="18%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="84%" cy="68%" r="46%">
+      <stop offset="0%" stop-color="#28C2B0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#28C2B0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassPanel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="iconPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EEF4FC"/>
+    </linearGradient>
+    <linearGradient id="accentStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#28C2B0"/>
+    </linearGradient>
+    <pattern id="topoGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="310" rx="24" fill="url(#heroBg)"/>
+  <rect width="960" height="310" rx="24" fill="url(#topoGrid)"/>
+  <rect width="960" height="310" rx="24" fill="url(#glowBlue)"/>
+  <rect width="960" height="310" rx="24" fill="url(#glowTeal)"/>
+
+  <!-- Alpine topographic contour ribbons -->
+  <path d="M520,24 C630,92 760,34 960,110" fill="none" stroke="#38BDF8" stroke-opacity="0.15" stroke-width="1.3"/>
+  <path d="M480,68 C620,145 785,84 960,165" fill="none" stroke="#28C2B0" stroke-opacity="0.12" stroke-width="1.3"/>
+  <path d="M590,282 C710,198 835,244 960,195" fill="none" stroke="#0A84FF" stroke-opacity="0.14" stroke-width="1.3"/>
+
+  <!-- Frosted Glass Hero Card -->
+  <rect x="32" y="32" width="896" height="246" rx="22" fill="url(#glassPanel)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+
+  <!-- App Icon Squircle (real alpine peak motif from H RIDE APK) -->
+  <g transform="translate(66, 66)">
+    <rect x="0" y="0" width="98" height="98" rx="24" fill="url(#iconPlate)" stroke="#0A84FF" stroke-opacity="0.32" stroke-width="1.5"/>
+    <path d="M16,69 L35,44 L44,52 L53,30 L62,45 L69,41 L82,69" fill="none" stroke="#111827" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M29,57 L40,46" fill="none" stroke="#111827" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M59,58 L69,45" fill="none" stroke="#111827" stroke-width="3.6" stroke-linecap="round"/>
+    <circle cx="80" cy="20" r="5" fill="#0A84FF" fill-opacity="0.9"/>
+  </g>
+
+  <!-- Title & Version Pill -->
+  <text x="190" y="100" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="0.4">H RIDE</text>
+  <rect x="352" y="70" width="124" height="30" rx="15" fill="#0A84FF" fill-opacity="0.22" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="414" y="90" text-anchor="middle" fill="#DBEAFE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">LiquidVelo v7.8</text>
+
+  <!-- Right-side mini live speed arc accent -->
+  <g transform="translate(806, 108)">
+    <circle cx="0" cy="0" r="42" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <path d="M -28,28 A 40,40 0 1,1 28,28" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M -28,28 A 40,40 0 1,1 30,-24" fill="none" stroke="url(#accentStroke)" stroke-width="5.5" stroke-linecap="round"/>
+    <text x="0" y="4" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">34.8</text>
+    <text x="0" y="20" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5">km/h</text>
+  </g>
+
+  <text x="190" y="134" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Liquid Glass Cycling Computer, 3-Axis G-Force Telemetry &amp; Tire Pressure Lab</text>
+  <text x="190" y="160" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5">实时液态玻璃光学折射 · 双模卫星轨迹码表 · 三轴 G 值与海拔剖面 · 山地 / 公路胎压物理测算</text>
+
+  <!-- 5 Glass Feature Pills -->
+  <g transform="translate(66, 206)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">
+    <rect x="0" y="0" width="140" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="70" y="21" text-anchor="middle" fill="#E2E8F0">Jetpack Compose</text>
+
+    <rect x="152" y="0" width="166" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="235" y="21" text-anchor="middle" fill="#E2E8F0">Liquid Glass Optical UI</text>
+
+    <rect x="330" y="0" width="158" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="409" y="21" text-anchor="middle" fill="#E2E8F0">OSMDroid + ArcGIS</text>
+
+    <rect x="500" y="0" width="152" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="576" y="21" text-anchor="middle" fill="#E2E8F0">GPS + 3-Axis IMU</text>
+
+    <rect x="664" y="0" width="164" height="34" rx="17" fill="#0A84FF" fill-opacity="0.24" stroke="#60A5FA" stroke-opacity="0.42"/>
+    <text x="746" y="21" text-anchor="middle" fill="#EFF6FF">Android 8.0+ · API 26</text>
+  </g>
+</svg>
