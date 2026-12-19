@@ -6,9 +6,9 @@
 
 **Liquid Glass Cycling Computer, 3-Axis IMU Telemetry & Dual-Discipline Tire Pressure Lab for Android**
 
-[![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-0284C7?style=flat-square&logo=android&logoColor=white)](https://github.com/hujinming147258-sudo/H_RIDE/releases/tag/v7.8)
-[![Compose](https://img.shields.io/badge/Jetpack%20Compose-Liquid%20Glass-38BDF8?style=flat-square)](https://github.com/Kyant0/AndroidLiquidGlass)
-[![Maps](https://img.shields.io/badge/Maps-OSMDroid%20%7C%20ArcGIS-0F766E?style=flat-square)](#live-cockpit--3-axis-imu-telemetry)
+[![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-0A84FF?style=flat-square&logo=android&logoColor=white)](https://github.com/hujinming147258-sudo/H_RIDE/releases/tag/v7.8)
+[![Compose](https://img.shields.io/badge/Jetpack%20Compose-Liquid%20Glass-0A84FF?style=flat-square)](https://github.com/Kyant0/AndroidLiquidGlass)
+[![Maps](https://img.shields.io/badge/Maps-OSMDroid%20%7C%20ArcGIS-475569?style=flat-square)](#live-cockpit--3-axis-imu-telemetry)
 [![License: MIT](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)](LICENSE)
 [![Release](https://img.shields.io/badge/Release-v7.8%20APK-0F172A?style=flat-square)](https://github.com/hujinming147258-sudo/H_RIDE/releases/tag/v7.8)
 

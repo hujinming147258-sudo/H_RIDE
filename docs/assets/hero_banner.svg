@@ -1,89 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280">
+  
   <defs>
-    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09111E"/>
-      <stop offset="52%" stop-color="#0F1C32"/>
-      <stop offset="100%" stop-color="#0B192B"/>
+    <!-- Ambient daylight canvas gradient -->
+    <linearGradient id="hrh_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F8FC"/>
+      <stop offset="50%" stop-color="#EEF2F8"/>
+      <stop offset="100%" stop-color="#E7EDF6"/>
     </linearGradient>
-    <radialGradient id="glowBlue" cx="18%" cy="32%" r="48%">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+
+    <!-- Soft optical refraction caustics behind glass (monochrome + whisper accent) -->
+    <radialGradient id="hrh_caustic1" cx="22%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#DFE8F4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#DFE8F4" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowTeal" cx="84%" cy="68%" r="46%">
-      <stop offset="0%" stop-color="#28C2B0" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#28C2B0" stop-opacity="0"/>
+    <radialGradient id="hrh_caustic2" cx="84%" cy="82%" r="52%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#D7E2F0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D7E2F0" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="glassPanel" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+
+    <!-- Liquid Glass panel body (translucent frosted fill with internal light bounce) -->
+    <linearGradient id="hrh_glass" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.78"/>
     </linearGradient>
-    <linearGradient id="iconPlate" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#EEF4FC"/>
+
+    <!-- Inner sub-card recessed glass -->
+    <linearGradient id="hrh_subglass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F7FB" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.72"/>
     </linearGradient>
-    <linearGradient id="accentStroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0A84FF"/>
-      <stop offset="100%" stop-color="#28C2B0"/>
+
+    <!-- Pure optical white specular rim (NO neon/colored border) -->
+    <linearGradient id="hrh_rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.62"/>
     </linearGradient>
-    <pattern id="topoGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
+
+    <!-- Top specular reflection sheen -->
+    <linearGradient id="hrh_sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Active liquid lens capsule (white specular refraction pill) -->
+    <linearGradient id="hrh_lens" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#F8FAFD" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <!-- Accent liquid glass pill (refractive top light on single brand accent) -->
+    <linearGradient id="hrh_accent_glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="1.0"/>
+    </linearGradient>
+
+    <!-- Soft area fill under curve -->
+    <linearGradient id="hrh_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <!-- Ultra-soft natural optical elevation shadow (neutral, zero glow) -->
+    <filter id="hrh_shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="hrh_pill_shadow" x="-12%" y="-18%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
   </defs>
-
-  <rect width="960" height="310" rx="24" fill="url(#heroBg)"/>
-  <rect width="960" height="310" rx="24" fill="url(#topoGrid)"/>
-  <rect width="960" height="310" rx="24" fill="url(#glowBlue)"/>
-  <rect width="960" height="310" rx="24" fill="url(#glowTeal)"/>
-
-  <!-- Alpine topographic contour ribbons -->
-  <path d="M520,24 C630,92 760,34 960,110" fill="none" stroke="#38BDF8" stroke-opacity="0.15" stroke-width="1.3"/>
-  <path d="M480,68 C620,145 785,84 960,165" fill="none" stroke="#28C2B0" stroke-opacity="0.12" stroke-width="1.3"/>
-  <path d="M590,282 C710,198 835,244 960,195" fill="none" stroke="#0A84FF" stroke-opacity="0.14" stroke-width="1.3"/>
-
-  <!-- Frosted Glass Hero Card -->
-  <rect x="32" y="32" width="896" height="246" rx="22" fill="url(#glassPanel)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
-
-  <!-- App Icon Squircle (real alpine peak motif from H RIDE APK) -->
-  <g transform="translate(66, 66)">
-    <rect x="0" y="0" width="98" height="98" rx="24" fill="url(#iconPlate)" stroke="#0A84FF" stroke-opacity="0.32" stroke-width="1.5"/>
-    <path d="M16,69 L35,44 L44,52 L53,30 L62,45 L69,41 L82,69" fill="none" stroke="#111827" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M29,57 L40,46" fill="none" stroke="#111827" stroke-width="3.6" stroke-linecap="round"/>
-    <path d="M59,58 L69,45" fill="none" stroke="#111827" stroke-width="3.6" stroke-linecap="round"/>
-    <circle cx="80" cy="20" r="5" fill="#0A84FF" fill-opacity="0.9"/>
+  
+  <rect width="960" height="280" rx="28" fill="url(#hrh_bg)"/>
+  <!-- Subtle daylight refraction bands visible through translucent glass -->
+  <ellipse cx="211" cy="50" rx="403" ry="182" fill="url(#hrh_caustic1)"/>
+  <ellipse cx="787" cy="235" rx="422" ry="168" fill="url(#hrh_caustic2)"/>
+  <path d="M -20 202 Q 307 134 614 190 T 980 129" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="24"/>
+  <path d="M -20 84 Q 422 34 980 101" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="16"/>
+  <rect x="0.75" y="0.75" width="958.5" height="278.5" rx="27.25" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+  
+  <g filter="url(#hrh_shadow)">
+    <rect x="28" y="26" width="904" height="228" rx="26" fill="url(#hrh_glass)" stroke="url(#hrh_rim)" stroke-width="1.2"/>
+    <!-- Optical top specular reflection -->
+    <path d="M 54 27.2 L 906 27.2 A 26 26 0 0 1 930.8 52 L 930.8 74.0 Q 480.0 52.0 29.2 74.0 L 29.2 52 A 26 26 0 0 1 54 27.2 Z" fill="url(#hrh_sheen)"/>
+    <!-- Bottom internal glass reflection line -->
+    <line x1="54" y1="252.8" x2="906" y2="252.8" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="1"/>
   </g>
 
-  <!-- Title & Version Pill -->
-  <text x="190" y="100" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="0.4">H RIDE</text>
-  <rect x="352" y="70" width="124" height="30" rx="15" fill="#0A84FF" fill-opacity="0.22" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="414" y="90" text-anchor="middle" fill="#DBEAFE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">LiquidVelo v7.8</text>
-
-  <!-- Right-side mini live speed arc accent -->
-  <g transform="translate(806, 108)">
-    <circle cx="0" cy="0" r="42" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <path d="M -28,28 A 40,40 0 1,1 28,28" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="5.5" stroke-linecap="round"/>
-    <path d="M -28,28 A 40,40 0 1,1 30,-24" fill="none" stroke="url(#accentStroke)" stroke-width="5.5" stroke-linecap="round"/>
-    <text x="0" y="4" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">34.8</text>
-    <text x="0" y="20" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5">km/h</text>
+  <!-- Real H RIDE Squircle App Icon (Gallery white, zero colored glow) -->
+  <g transform="translate(64, 58)" filter="url(#hrh_pill_shadow)">
+    <rect width="96" height="96" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Authentic mountain peak silhouette from ic_launcher_foreground.png -->
+    <path d="M 18 68 L 36 44 L 46 54 L 58 32 L 70 50 L 78 68" fill="none" stroke="#14181F" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 50 57 L 60 44 L 70 58" fill="none" stroke="#14181F" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="72" cy="26" r="5" fill="#0A84FF"/>
   </g>
 
-  <text x="190" y="134" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Liquid Glass Cycling Computer, 3-Axis G-Force Telemetry &amp; Tire Pressure Lab</text>
-  <text x="190" y="160" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5">实时液态玻璃光学折射 · 双模卫星轨迹码表 · 三轴 G 值与海拔剖面 · 山地 / 公路胎压物理测算</text>
+  <!-- Title & Subtitle -->
+  <text x="188" y="98" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="40" font-weight="700" fill="#14181F" letter-spacing="-0.8">H RIDE</text>
+  <rect x="336" y="70" width="124" height="32" rx="16" fill="url(#hrh_lens)" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="398" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#0A84FF">LiquidVelo v7.8</text>
 
-  <!-- 5 Glass Feature Pills -->
-  <g transform="translate(66, 206)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">
-    <rect x="0" y="0" width="140" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <text x="70" y="21" text-anchor="middle" fill="#E2E8F0">Jetpack Compose</text>
+  <text x="188" y="130" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="16" font-weight="500" fill="#14181F">Liquid Glass Cycling Computer, 3-Axis IMU Telemetry &amp; Tire Pressure Lab</text>
+  <text x="188" y="154" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13.5" fill="#64748B">实时液态玻璃光学折射 · 双模卫星轨迹码表 · 三轴 G 值与海拔剖面 · 山地 / 公路胎压测算</text>
 
-    <rect x="152" y="0" width="166" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <text x="235" y="21" text-anchor="middle" fill="#E2E8F0">Liquid Glass Optical UI</text>
+  <!-- Minimalist Right Speedometer Glance (pure neutral ring + single accent arc) -->
+  <g transform="translate(834, 108)">
+    <circle r="44" fill="url(#hrh_subglass)" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle r="36" fill="none" stroke="#E2E8F0" stroke-width="5.5" stroke-dasharray="150.8 80" stroke-linecap="round" transform="rotate(150)"/>
+    <circle r="36" fill="none" stroke="#0A84FF" stroke-width="5.5" stroke-dasharray="94 140" stroke-linecap="round" transform="rotate(150)"/>
+    <text x="0" y="5" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="20" font-weight="700" fill="#14181F">34.8</text>
+    <text x="0" y="21" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="10.5" font-weight="500" fill="#64748B">km/h</text>
+  </g>
 
-    <rect x="330" y="0" width="158" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <text x="409" y="21" text-anchor="middle" fill="#E2E8F0">OSMDroid + ArcGIS</text>
+  <!-- 4 Mathematically Symmetric Glass Feature Pills (x=64..896, width=832: 4x196 + 3x16 = 832) -->
+  <g filter="url(#hrh_pill_shadow)">
+    <rect x="64"  y="190" width="196" height="36" rx="18" fill="url(#hrh_lens)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="162" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#14181F">Jetpack Compose</text>
 
-    <rect x="500" y="0" width="152" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <text x="576" y="21" text-anchor="middle" fill="#E2E8F0">GPS + 3-Axis IMU</text>
+    <rect x="276" y="190" width="196" height="36" rx="18" fill="url(#hrh_lens)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="374" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#14181F">Liquid Glass Optical UI</text>
 
-    <rect x="664" y="0" width="164" height="34" rx="17" fill="#0A84FF" fill-opacity="0.24" stroke="#60A5FA" stroke-opacity="0.42"/>
-    <text x="746" y="21" text-anchor="middle" fill="#EFF6FF">Android 8.0+ · API 26</text>
+    <rect x="488" y="190" width="196" height="36" rx="18" fill="url(#hrh_lens)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="586" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#14181F">OSMDroid · ArcGIS</text>
+
+    <rect x="700" y="190" width="196" height="36" rx="18" fill="url(#hrh_accent_glass)"/>
+    <line x1="718" y1="191.2" x2="878" y2="191.2" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="798" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Android 8.0+ · API 26</text>
   </g>
 </svg>

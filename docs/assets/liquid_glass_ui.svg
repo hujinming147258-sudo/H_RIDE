@@ -1,99 +1,187 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350">
+  
   <defs>
-    <linearGradient id="uiBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1524"/>
-      <stop offset="100%" stop-color="#132238"/>
+    <!-- Ambient daylight canvas gradient -->
+    <linearGradient id="hru_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F8FC"/>
+      <stop offset="50%" stop-color="#EEF2F8"/>
+      <stop offset="100%" stop-color="#E7EDF6"/>
     </linearGradient>
-    <linearGradient id="glassSurface" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+
+    <!-- Soft optical refraction caustics behind glass (monochrome + whisper accent) -->
+    <radialGradient id="hru_caustic1" cx="22%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#DFE8F4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#DFE8F4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hru_caustic2" cx="84%" cy="82%" r="52%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#D7E2F0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D7E2F0" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Liquid Glass panel body (translucent frosted fill with internal light bounce) -->
+    <linearGradient id="hru_glass" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.78"/>
     </linearGradient>
-    <linearGradient id="dockBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+
+    <!-- Inner sub-card recessed glass -->
+    <linearGradient id="hru_subglass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F7FB" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.72"/>
     </linearGradient>
+
+    <!-- Pure optical white specular rim (NO neon/colored border) -->
+    <linearGradient id="hru_rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <!-- Top specular reflection sheen -->
+    <linearGradient id="hru_sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Active liquid lens capsule (white specular refraction pill) -->
+    <linearGradient id="hru_lens" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#F8FAFD" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <!-- Accent liquid glass pill (refractive top light on single brand accent) -->
+    <linearGradient id="hru_accent_glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="1.0"/>
+    </linearGradient>
+
+    <!-- Soft area fill under curve -->
+    <linearGradient id="hru_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <!-- Ultra-soft natural optical elevation shadow (neutral, zero glow) -->
+    <filter id="hru_shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="hru_pill_shadow" x="-12%" y="-18%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
   </defs>
+  
+  <rect width="960" height="350" rx="28" fill="url(#hru_bg)"/>
+  <!-- Subtle daylight refraction bands visible through translucent glass -->
+  <ellipse cx="211" cy="63" rx="403" ry="228" fill="url(#hru_caustic1)"/>
+  <ellipse cx="787" cy="294" rx="422" ry="210" fill="url(#hru_caustic2)"/>
+  <path d="M -20 252 Q 307 168 614 238 T 980 161" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="24"/>
+  <path d="M -20 105 Q 422 42 980 126" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="16"/>
+  <rect x="0.75" y="0.75" width="958.5" height="348.5" rx="27.25" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
 
-  <rect width="960" height="350" rx="22" fill="url(#uiBg)"/>
-
-  <text x="28" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">LIQUID GLASS INTERACTIONS · 光学玻璃交互与多维主题工作室</text>
-
-  <!-- TOP LEFT: Slide-to-Start & 3-2-1 Countdown -->
-  <g transform="translate(28, 52)">
-    <rect width="438" height="176" rx="20" fill="url(#glassSurface)" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <text x="22" y="30" fill="#E2E8F0" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="700">右滑启程 &amp; 3-2-1 触感倒计时</text>
-    <text x="22" y="48" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">CountdownOverlay · Spring Physics + Haptic Waveforms</text>
-
-    <!-- Slide Track -->
-    <rect x="22" y="72" width="262" height="54" rx="27" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.22"/>
-    <circle cx="49" cy="99" r="22" fill="#0A84FF"/>
-    <path d="M43,99 L55,99 M50,94 L55,99 L50,104" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="168" y="104" text-anchor="middle" fill="#CBD5E1" font-family="'PingFang SC', sans-serif" font-size="13" font-weight="500">右滑开始骑行  &gt;&gt;&gt;</text>
-
-    <!-- 3-2-1 Countdown Ring -->
-    <g transform="translate(362, 102)">
-      <circle cx="0" cy="0" r="46" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
-      <path d="M 0,-38 A 38,38 0 1,1 -33,19" fill="none" stroke="#28C2B0" stroke-width="5.5" stroke-linecap="round"/>
-      <text x="0" y="12" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="34" font-weight="800">3</text>
-    </g>
-
-    <text x="22" y="154" fill="#94A3B8" font-family="'PingFang SC', sans-serif" font-size="11">支持跳过倒计时 · 取消返回 · 独立触感反馈</text>
+  <!-- Top Header -->
+  <text x="32" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#14181F" letter-spacing="0.4">LIQUID GLASS UI · 液态玻璃交互与悬浮导航</text>
+  <g filter="url(#hru_pill_shadow)">
+    <rect x="802" y="18" width="130" height="28" rx="14" fill="url(#hru_lens)" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="867" y="36" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#64748B">光学折射 · 85%</text>
   </g>
 
-  <!-- TOP RIGHT: Theme Studio & 7-Day / Z1-Z5 Analytics -->
-  <g transform="translate(486, 52)">
-    <rect width="446" height="176" rx="20" fill="url(#glassSurface)" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <text x="22" y="30" fill="#E2E8F0" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="700">主题预设 · 6 组自定义重点色 · 光学折射强度</text>
+  <!-- TOP ROW: 2 Perfectly Symmetric Panels (x=28, w=442, h=156) & (x=490, w=442, h=156) -->
+  <!-- Top-Left: Real MapScreen HUD & Start Ride Action Row -->
+  
+  <g filter="url(#hru_shadow)">
+    <rect x="28" y="56" width="442" height="156" rx="24" fill="url(#hru_glass)" stroke="url(#hru_rim)" stroke-width="1.2"/>
+    <!-- Optical top specular reflection -->
+    <path d="M 52 57.2 L 446 57.2 A 24 24 0 0 1 468.8 80 L 468.8 93.4 Q 249.0 74.7 29.2 93.4 L 29.2 80 A 24 24 0 0 1 52 57.2 Z" fill="url(#hru_sheen)"/>
+    <!-- Bottom internal glass reflection line -->
+    <line x1="52" y1="210.8" x2="446" y2="210.8" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="1"/>
+  </g>
+  <text x="52" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#14181F">地图浮层与启程控件</text>
+  <text x="52" y="103" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" fill="#64748B">MapScreen · 定位按钮与开始骑行胶囊对称分布</text>
 
-    <!-- Two Theme Cards -->
-    <rect x="22" y="44" width="194" height="58" rx="14" fill="#F6F8FC"/>
-    <circle cx="44" cy="73" r="12" fill="#0A84FF"/>
-    <text x="64" y="69" fill="#12161F" font-family="'PingFang SC', sans-serif" font-size="12" font-weight="700">晴空冰川白</text>
-    <text x="64" y="86" fill="#5D687A" font-family="ui-monospace, monospace" font-size="10">#0A84FF · #28C2B0</text>
+  <!-- Real Map Top Pills Row -->
+  <g>
+    <rect x="52" y="118" width="144" height="30" rx="15" fill="url(#hru_subglass)" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="68" cy="133" r="3.5" fill="#0A84FF"/>
+    <text x="80" y="137" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#14181F">GPS正常 · ±3m</text>
 
-    <rect x="230" y="44" width="194" height="58" rx="14" fill="#FAF6F0"/>
-    <circle cx="252" cy="73" r="12" fill="#D96B43"/>
-    <text x="272" y="69" fill="#1E1915" font-family="'PingFang SC', sans-serif" font-size="12" font-weight="700">暖绒茶白丝绸</text>
-    <text x="272" y="86" fill="#73685D" font-family="ui-monospace, monospace" font-size="10">#D96B43 · #CF9054</text>
-
-    <!-- 6 Quick Accent Orbs -->
-    <g transform="translate(22, 122)">
-      <circle cx="14" cy="14" r="13" fill="#0A84FF" stroke="#FFFFFF" stroke-width="2"/>
-      <circle cx="50" cy="14" r="13" fill="#D96B43" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
-      <circle cx="86" cy="14" r="13" fill="#16A34A" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
-      <circle cx="122" cy="14" r="13" fill="#D97706" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
-      <circle cx="158" cy="14" r="13" fill="#6D5BD0" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
-      <circle cx="194" cy="14" r="13" fill="#181C24" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
-
-      <!-- Glass Strength Indicator -->
-      <text x="234" y="10" fill="#CBD5E1" font-family="'PingFang SC', sans-serif" font-size="10.5">光学玻璃折射强度</text>
-      <text x="402" y="10" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">85%</text>
-      <rect x="234" y="18" width="168" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.16"/>
-      <rect x="234" y="18" width="96" height="7" rx="3.5" fill="#38BDF8"/>
-    </g>
-
-    <text x="22" y="164" fill="#94A3B8" font-family="'PingFang SC', sans-serif" font-size="11">支持自定义三色 HEX、16:9 名片与码表图片/视频背景、Z1–Z5 遥测分析</text>
+    <rect x="292" y="118" width="154" height="30" rx="15" fill="#EEF2F7"/>
+    <rect x="295" y="121" width="74" height="24" rx="12" fill="#FFFFFF"/>
+    <text x="332" y="137" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#14181F">道路矢量</text>
+    <text x="406" y="137" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="500" fill="#64748B">卫星影像</text>
   </g>
 
-  <!-- BOTTOM: Floating Apple-Style Liquid Glass Dock Bar -->
-  <g transform="translate(28, 246)">
-    <!-- Location Orb -->
-    <circle cx="32" cy="40" r="28" fill="url(#dockBg)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2"/>
-    <circle cx="32" cy="40" r="9" fill="none" stroke="#F8FAFC" stroke-width="2"/>
-    <circle cx="32" cy="40" r="3" fill="#38BDF8"/>
+  <!-- Real AppleDockBar Action Row (left circular locate button, right Start Ride pill) -->
+  <g filter="url(#hru_pill_shadow)">
+    <circle cx="72" cy="179" r="20" fill="url(#hru_lens)" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="72" cy="179" r="6" fill="none" stroke="#14181F" stroke-width="1.8"/>
+    <circle cx="72" cy="179" r="2" fill="#14181F"/>
+    <line x1="72" y1="169" x2="72" y2="172" stroke="#14181F" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="72" y1="186" x2="72" y2="189" stroke="#14181F" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="62" y1="179" x2="65" y2="179" stroke="#14181F" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="79" y1="179" x2="82" y2="179" stroke="#14181F" stroke-width="1.6" stroke-linecap="round"/>
 
-    <!-- Center 4-Tab Dock -->
-    <rect x="82" y="6" width="668" height="68" rx="34" fill="url(#dockBg)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2"/>
-    <!-- Refracted Active Pill -->
-    <rect x="90" y="13" width="160" height="54" rx="27" fill="#0A84FF" fill-opacity="0.34" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
-    <text x="170" y="45" text-anchor="middle" fill="#FFFFFF" font-family="'PingFang SC', sans-serif" font-size="14" font-weight="700">骑行 · Ride</text>
-    <text x="334" y="45" text-anchor="middle" fill="#CBD5E1" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="500">记录 · History</text>
-    <text x="498" y="45" text-anchor="middle" fill="#CBD5E1" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="500">工具 · Tools</text>
-    <text x="662" y="45" text-anchor="middle" fill="#CBD5E1" font-family="'PingFang SC', sans-serif" font-size="13.5" font-weight="500">我的 · Profile</text>
+    <rect x="312" y="159" width="134" height="40" rx="20" fill="url(#hru_accent_glass)"/>
+    <line x1="330" y1="160.2" x2="428" y2="160.2" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <polygon points="342,172 342,186 353,179" fill="#FFFFFF"/>
+    <text x="392" y="184" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">开始骑行</text>
+  </g>
 
-    <!-- Start Ride Pill -->
-    <rect x="772" y="12" width="132" height="56" rx="28" fill="#0A84FF" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
-    <polygon points="802,32 802,48 815,40" fill="#FFFFFF"/>
-    <text x="854" y="45" text-anchor="middle" fill="#FFFFFF" font-family="'PingFang SC', sans-serif" font-size="14" font-weight="700">开始骑行</text>
+  <!-- Top-Right: Real ThemePreset Cards (STRICTLY INSIDE x=514..908, w=394: 2x190 + 14) -->
+  
+  <g filter="url(#hru_shadow)">
+    <rect x="490" y="56" width="442" height="156" rx="24" fill="url(#hru_glass)" stroke="url(#hru_rim)" stroke-width="1.2"/>
+    <!-- Optical top specular reflection -->
+    <path d="M 514 57.2 L 908 57.2 A 24 24 0 0 1 930.8 80 L 930.8 93.4 Q 711.0 74.7 491.2 93.4 L 491.2 80 A 24 24 0 0 1 514 57.2 Z" fill="url(#hru_sheen)"/>
+    <!-- Bottom internal glass reflection line -->
+    <line x1="514" y1="210.8" x2="908" y2="210.8" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="1"/>
+  </g>
+  <text x="514" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="13.5" font-weight="700" fill="#14181F">双画廊主题与光学折射</text>
+  <text x="514" y="103" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" fill="#64748B">ThemePreset · 通透纯白底与低对比温润画廊</text>
+
+  <!-- 2 Equal-Width Theme Cards strictly inside padding -->
+  <g>
+    <rect x="514" y="116" width="190" height="52" rx="14" fill="url(#hru_lens)" stroke="#CBD5E1" stroke-width="1" filter="url(#hru_pill_shadow)"/><line x1="528" y1="117" x2="690" y2="117" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="536" cy="142" r="9" fill="#0A84FF"/>
+    <text x="554" y="138" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="700" fill="#14181F">晴空冰川白</text>
+    <text x="554" y="154" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="10.5" fill="#64748B">#F6F8FC · #0A84FF</text>
+
+    <rect x="718" y="116" width="190" height="52" rx="14" fill="#F6F5F1" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="740" cy="142" r="9" fill="#64748B"/>
+    <text x="758" y="138" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="700" fill="#14181F">暖绒茶白丝绸</text>
+    <text x="758" y="154" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="10.5" fill="#64748B">#F6F5F1 · 低对比</text>
+  </g>
+
+  <!-- Clean Glass Strength Slider -->
+  <text x="514" y="191" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11.5" font-weight="600" fill="#64748B">玻璃折射强度</text>
+  <rect x="606" y="184" width="256" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="606" y="184" width="218" height="6" rx="3" fill="#0A84FF"/>
+  <circle cx="824" cy="187" r="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="908" y="191" text-anchor="end" font-family="'SF Mono', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" fill="#14181F">85%</text>
+
+  <!-- BOTTOM ROW: Real Full-Width 4-Tab AppleDockBar (x=28, y=232, w=904, h=92) -->
+  
+  <g filter="url(#hru_shadow)">
+    <rect x="28" y="232" width="904" height="92" rx="26" fill="url(#hru_glass)" stroke="url(#hru_rim)" stroke-width="1.2"/>
+    <!-- Optical top specular reflection -->
+    <path d="M 54 233.2 L 906 233.2 A 26 26 0 0 1 930.8 258 L 930.8 254.1 Q 480.0 243.0 29.2 254.1 L 29.2 258 A 26 26 0 0 1 54 233.2 Z" fill="url(#hru_sheen)"/>
+    <!-- Bottom internal glass reflection line -->
+    <line x1="54" y1="322.8" x2="906" y2="322.8" stroke="#FFFFFF" stroke-opacity="0.80" stroke-width="1"/>
+  </g>
+  <text x="52" y="254" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#64748B">AppleDockBar · 四栏等宽光学折射底栏</text>
+
+  <!-- Outer floating glass capsule (x=140..820, w=680, h=52; 4 tabs x 166 + 2x8 padding = 680) -->
+  <g filter="url(#hru_pill_shadow)">
+    <rect x="140" y="264" width="680" height="48" rx="24" fill="url(#hru_glass)" stroke="url(#hru_rim)" stroke-width="1.2"/>
+    <!-- Refractive active lens capsule over Tab 1 (骑行) -->
+    <rect x="146" y="269" width="166" height="38" rx="19" fill="url(#hru_lens)" stroke="#FFFFFF" stroke-width="1.2" filter="url(#hru_pill_shadow)"/>
+    <!-- Tab labels strictly centered in 4 symmetric 166px slots: centers at 229, 397, 565, 733 -->
+    <text x="229" y="293" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="700" fill="#0A84FF">骑行</text>
+    <text x="397" y="293" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" fill="#64748B">记录</text>
+    <text x="565" y="293" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" fill="#64748B">工具</text>
+    <text x="733" y="293" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" fill="#64748B">我的</text>
   </g>
 </svg>
